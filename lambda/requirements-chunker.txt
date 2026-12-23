@@ -2,10 +2,10 @@
 #    uv pip compile lambda/requirements-chunker.in --python-version 3.12 --output-file lambda/requirements-chunker.txt
 annotated-doc==0.0.4
     # via typer
-anyio==4.13.0
+anyio==4.14.2
     # via httpx
 boto3==1.43.4
-    # via -r lambda/requirements-chunker.in
+    # via -r requirements-chunker.in
 botocore==1.43.4
     # via
     #   boto3
@@ -59,7 +59,7 @@ shellingham==1.5.4
 six==1.17.0
     # via python-dateutil
 tokenizers==0.23.1
-    # via -r lambda/requirements-chunker.in
+    # via -r requirements-chunker.in
 tqdm==4.67.3
     # via huggingface-hub
 typer==0.25.1

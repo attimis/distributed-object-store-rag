@@ -6,6 +6,6 @@
 boto3>=1.35
 fastembed>=0.5
 lancedb>=0.18
-pyarrow>=18.0
+pyarrow>=26.0.1
 numpy>=1.26
 tokenizers>=0.20
